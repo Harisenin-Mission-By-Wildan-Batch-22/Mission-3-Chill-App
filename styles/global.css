@@ -1,0 +1,212 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&display=swap");
+
+:root {
+  --font-primary: "Lato", sans-serif;
+
+  /* Font Weight */
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  /* Heading Size */
+  --heading-1: 48px;
+  --heading-2: 40px;
+  --heading-3: 32px;
+  --heading-4: 24px;
+  --heading-5: 20px;
+  --heading-6: 18px;
+
+  /* Body Size */
+  --body-large: 18px;
+  --body-medium: 16px;
+  --body-small: 14px;
+
+  /* Caption Size */
+  --caption-1: 12px;
+  --caption-2: 10px;
+
+  /* Text Color */
+  --text-primary: #222222;
+  --text-secondary: #b0b0b0;
+
+  /* Main / Primary Colors */
+  --color-primary: #3254ff;
+  --color-primary-100: #243fdb;
+  --color-primary-200: #192db7;
+  --color-primary-300: #0f1e93;
+  --color-primary-400: #09147a;
+
+  /* Text Dark Colors */
+  --text-dark-primary: #534f5a;
+  --text-dark-secondary: #7a767e;
+  --text-dark-disabled: #b5b2b7;
+
+  /* Text Light Colors */
+  --text-light-primary: #FFFFFF;
+  --text-light-secondary: #efecfd;
+  --text-light-disabled: #9D9EA1;
+
+  /* Other / Background Colors */
+  --color-paper-bg: #22282a;
+  --color-body-bg: #2f3334;
+  --color-header-bg: #181a1c;
+  --color-extra-bg: #3d4142;
+
+  /* Border & Input */
+  --color-outline-border: #e7e3fc3b;
+  --color-input-border: #e7e3fc38;
+  --color-input-bg: #e7e3fc0a;
+  --color-chip-bg: #e7e3fc14;
+
+  /* Info Colors */
+  --color-info-pressed: #014db7;
+  --color-info-hover: #0367db;
+  --color-info-default: #0686ff;
+  --color-info-bg: #f0fbfe;
+
+  /* Success Colors */
+  --color-success-pressed: #5fa325;
+  --color-success-hover: #7fc136;
+  --color-success-default: #9fe04a;
+  --color-success-bg: #f6fee0;
+
+  /* Warning Colors */
+  --color-warning-pressed: #b6a207;
+  --color-warning-hover: #dac40a;
+  --color-warning-default: #ffe711;
+  --color-warning-bg: #fefdd9;
+
+  /* Error Colors */
+  --color-error-pressed: #b71e1d;
+  --color-error-hover: #dc3a2a;
+  --color-error-default: #fe5b3a;
+  --color-error-bg: #fff4eb;
+
+  /* Greyscale Colors */
+  --grey-900: #212121;
+  --grey-800: #424242;
+  --grey-700: #616161;
+  --grey-600: #767676;
+  --grey-500: #9e9e9e;
+  --grey-400: #bdbdbd;
+  --grey-300: #e0e0e0;
+  --grey-200: #efefef;
+  --grey-100: #f6f6f6;
+  --grey-50: #fafafa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+/* ========================================
+   GLOBAL TYPOGRAPHY
+======================================== */
+
+body {
+  font-family: var(--font-primary);
+  color: var(--text-light-primary);
+  font-weight: var(--font-regular);
+}
+
+/* ========================================
+   HEADING
+======================================== */
+
+h1 {
+  font-size: var(--heading-1);
+  font-weight: var(--font-bold);
+}
+
+h2 {
+  font-size: var(--heading-2);
+  font-weight: var(--font-bold);
+}
+
+h3 {
+  font-size: var(--heading-3);
+  font-weight: var(--font-bold);
+}
+
+h4 {
+  font-size: var(--heading-4);
+  font-weight: var(--font-bold);
+}
+
+h5 {
+  font-size: var(--heading-5);
+  font-weight: var(--font-bold);
+}
+
+h6 {
+  font-size: var(--heading-6);
+  font-weight: var(--font-bold);
+}
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: white;
+
+  min-height: 47px;
+  padding: 14px 20px;
+
+  font-size: var(--body-medium);
+  font-weight: var(--font-semibold);
+
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Primary */
+.btn-primary {
+  background-color: var(--color-primary-300);
+}
+
+.btn-secondary {
+  background-color: var(--color-paper-bg);
+}
+
+.btn-outline-1 {
+  border: solid 1px var(--color-outline-border);
+  background-color: var(--color-extra-bg);
+  width: 100%;
+}
+
+.btn-outline-2 {
+  border: solid 1px var(--color-outline-border);
+  background-color: transparent;
+  width: 100%;
+}
+
+@media (max-width: 360px) {
+  button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: white;
+
+    min-height: 36px;
+    padding: 8px 20px;
+
+    font-size: var(--caption-2);
+    font-weight: var(--font-semibold);
+
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+}
