@@ -107,6 +107,10 @@ body {
   gap: 8px;
 }
 
+.card-footer button {
+  width: 100%;
+}
+
 .card-footer p {
   font-size: var(--body-small);
   font-weight: var(--font-medium);

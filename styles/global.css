@@ -43,9 +43,9 @@
   --text-dark-disabled: #b5b2b7;
 
   /* Text Light Colors */
-  --text-light-primary: #FFFFFF;
-  --text-light-secondary: #efecfd;
-  --text-light-disabled: #9D9EA1;
+  --text-light-primary: #ffffff;
+  --text-light-secondary: #c1c2c4;
+  --text-light-disabled: #9d9ea1;
 
   /* Other / Background Colors */
   --color-paper-bg: #22282a;
@@ -108,7 +108,8 @@
    GLOBAL TYPOGRAPHY
 ======================================== */
 
-body {
+body,
+a {
   font-family: var(--font-primary);
   color: var(--text-light-primary);
   font-weight: var(--font-regular);
@@ -159,7 +160,6 @@ button {
   gap: 20px;
   color: white;
 
-  min-height: 47px;
   padding: 14px 20px;
 
   font-size: var(--body-medium);
@@ -173,22 +173,26 @@ button {
 /* Primary */
 .btn-primary {
   background-color: var(--color-primary-300);
+  border: none;
+  font-size: var(--body-medium);
+  font-weight: var(--font-bold);
 }
 
 .btn-secondary {
   background-color: var(--color-paper-bg);
+  border: none;
+  font-size: var(--body-medium);
+  font-weight: var(--font-bold);
 }
 
 .btn-outline-1 {
   border: solid 1px var(--color-outline-border);
   background-color: var(--color-extra-bg);
-  width: 100%;
 }
 
 .btn-outline-2 {
   border: solid 1px var(--color-outline-border);
   background-color: transparent;
-  width: 100%;
 }
 
 @media (max-width: 360px) {
@@ -199,7 +203,6 @@ button {
     gap: 8px;
     color: white;
 
-    min-height: 36px;
     padding: 8px 20px;
 
     font-size: var(--caption-2);
